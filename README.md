@@ -6,9 +6,9 @@ Projeto de site para uma cafeteria fictícia, desenvolvido com **HTML, CSS e Jav
 - Layout responsivo
 - Cardápio de cafés
 - Carrinho de compras com:
-  - Adição e remoção de itens
-  - Controle de quantidade
-  - Cálculo automático do total
+- Adição e remoção de itens
+- Controle de quantidade
+- Cálculo automático do total
 
 ## 🛠 Tecnologias utilizadas
 - HTML5  
